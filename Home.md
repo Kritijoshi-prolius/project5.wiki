@@ -1,4 +1,11 @@
 *List of commands that we use for github*
+
+git checkout develop-asset :locate to the folder where the new branch is to be added
+git branch FLEE-7685 :creates new brnach from base branch, here develop-asset 
+
+git add file name :adds file to the branch. ad file in the folder
+ls :to see list of files
+
 git init : Initialize a new Git repository.
 
 git clone <repository URL>: Clone a remote repository to your local machine.

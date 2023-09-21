@@ -5,8 +5,11 @@ git branch FLEE-7685 :creates new brnach from base branch, here develop-asset
 
 git add file name :adds file to the branch. ad file in the folder
 ls :to see list of files
+git checkout -b(branch name) origin/base branch: 
+
 
 git init : Initialize a new Git repository.
+
 
 git clone <repository URL>: Clone a remote repository to your local machine.
 

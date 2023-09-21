@@ -1,11 +1,14 @@
 *List of commands that we use for github*
 
 git checkout develop-asset :locate to the folder where the new branch is to be added
-git branch FLEE-7685 :creates new brnach from base branch, here develop-asset 
+git branch FLEE-7685 :creates new branch from base branch, here develop-asset 
+// 1 command does 2 functions here//
+git checkout -b(branch name) origin/base branch: to make branch from a remote branch
 
 git add file name :adds file to the branch. ad file in the folder
 ls :to see list of files
-git checkout -b(branch name) origin/base branch: 
+git checkout -b(branch name) origin/base branch: to make branch from a remote branch
+git push origin<branch name> : to push code
 
 
 git init : Initialize a new Git repository.

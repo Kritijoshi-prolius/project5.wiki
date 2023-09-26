@@ -32,6 +32,8 @@ git checkout <branch_name>: Switch to a different branch.
 
 git merge <branch_name>: Merge changes from one branch into the current branch.
 
+git checkout -b (local-branch-name) (remote-name)/(remote-branch-name) 
+
 git pull: Fetch changes from the remote repository and merge them into the current branch.
 
 git push: Push your local changes to the remote repository.
